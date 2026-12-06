@@ -1,0 +1,67 @@
+{
+  "url": "https://automatal.github.io/files/projects/dosye-tutorial/",
+  "category": "projects",
+  "title": "Dosye — Tutorial",
+  "description": "Customize suas pastas da forma que desejar com diversas cores, imagens e formatos de ícones diferentes.",
+  "date": "2026-12-06",
+  "image": "https://raw.githubusercontent.com/cleitinhodev/dosye/refs/heads/main/docs/tutorial/assets/shot-main.webp",
+  "langs": ["pt-BR", "en", "es", "fr", "de", "it", "ja", "zh-CN"],
+  "i18n": {
+    "en": {
+      "title": "Dosye — Tutorial",
+      "description": "Customize your folders however you like with a variety of colors, images, and different icon shapes."
+    },
+    "es": {
+      "title": "Dosye — Tutorial",
+      "description": "Personaliza tus carpetas como quieras con una gran variedad de colores, imágenes y diferentes formas de iconos."
+    },
+    "fr": {
+      "title": "Dosye — Tutoriel",
+      "description": "Personnalisez vos dossiers selon vos envies avec une variété de couleurs, d'images et de formes d'icônes."
+    },
+    "de": {
+      "title": "Dosye — Anleitung",
+      "description": "Gestalte deine Ordner ganz nach deinen Wünschen mit verschiedenen Farben, Bildern und Symbolformen."
+    },
+    "it": {
+      "title": "Dosye — Tutorial",
+      "description": "Personalizza le tue cartelle come preferisci con una varietà di colori, immagini e diverse forme di icone."
+    },
+    "ja": {
+      "title": "Dosye — チュートリアル",
+      "description": "さまざまな色、画像、アイコンの形状を使って、フォルダーを自由にカスタマイズできます。"
+    },
+    "zh-CN": {
+      "title": "Dosye — 教程",
+      "description": "使用丰富的颜色、图片和不同形状的图标，随心所欲地自定义你的文件夹。"
+    },
+    "ko": {
+      "title": "Dosye — 튜토리얼",
+      "description": "다양한 색상, 이미지 및 아이콘 모양을 사용하여 원하는 대로 폴더를 꾸며보세요."
+    },
+    "ru": {
+      "title": "Dosye — Руководство",
+      "description": "Настраивайте свои папки по своему вкусу, используя различные цвета, изображения и формы значков."
+    },
+    "tr": {
+      "title": "Dosye — Eğitim",
+      "description": "Çeşitli renkler, görseller ve farklı simge şekilleriyle klasörlerinizi dilediğiniz gibi özelleştirin."
+    },
+    "id": {
+      "title": "Dosye — Tutorial",
+      "description": "Sesuaikan folder sesukamu dengan berbagai warna, gambar, dan bentuk ikon yang berbeda."
+    },
+    "hi": {
+      "title": "Dosye — ट्यूटोरियल",
+      "description": "विभिन्न रंगों, छवियों और आइकन के अलग-अलग आकारों के साथ अपने फ़ोल्डरों को अपनी पसंद के अनुसार कस्टमाइज़ करें।"
+    },
+    "bn": {
+      "title": "Dosye — টিউটোরিয়াল",
+      "description": "বিভিন্ন রং, ছবি এবং আইকনের নানা আকৃতি ব্যবহার করে আপনার ফোল্ডারগুলো নিজের পছন্দমতো সাজান।"
+    },
+    "ar": {
+      "title": "Dosye — درس تعليمي",
+      "description": "خصص مجلداتك بالطريقة التي تريدها باستخدام مجموعة متنوعة من الألوان والصور وأشكال الأيقونات المختلفة."
+    }
+  }
+}
