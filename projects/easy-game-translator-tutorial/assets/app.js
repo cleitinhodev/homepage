@@ -6,12 +6,12 @@
    pattern as the GitHub release), save, and upload the folder again.
    ===================================================================== */
 const CONFIG = {
-  VERSION: '4.0.9',
-  DOWNLOAD_WINDOWS: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.0.9/EasyGameTranslator-4.0.9-setup.exe',
-  DOWNLOAD_WINDOWS_PORTABLE: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.0.9/EasyGameTranslator-4.0.9-portable.exe',
-  DOWNLOAD_LINUX_APPIMAGE: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.0.9/EasyGameTranslator-4.0.9-x86_64.AppImage',
-  DOWNLOAD_LINUX_DEB: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.0.9/EasyGameTranslator-4.0.9-amd64.deb',
-  SHA256SUMS: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.0.9/SHA256SUMS.txt',
+  VERSION: '4.2',
+  DOWNLOAD_WINDOWS: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.2/EasyGameTranslator-4.2-setup.exe',
+  DOWNLOAD_WINDOWS_PORTABLE: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.2/EasyGameTranslator-4.2-portable.exe',
+  DOWNLOAD_LINUX_APPIMAGE: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.2/EasyGameTranslator-4.2-x86_64.AppImage',
+  DOWNLOAD_LINUX_DEB: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.2/EasyGameTranslator-4.2-amd64.deb',
+  SHA256SUMS: 'https://github.com/cleitinhodev/easy_game_translator/releases/download/v4.2/SHA256SUMS.txt',
   REPO: 'https://github.com/cleitinhodev/easy_game_translator',
   RELEASES: 'https://github.com/cleitinhodev/easy_game_translator/releases',
   DONATE: 'https://www.bugzinho.com/donate',
