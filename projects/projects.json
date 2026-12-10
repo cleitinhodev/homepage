@@ -1,5 +1,91 @@
 [
   {
+    "slug": "nyangif-tutorial",
+    "title": "NyanGIF - Tutorial",
+    "description": "Plataforma de visualização dinâmica e edição de imagens GIF, trazendo até melhorias de imagem com IA",
+    "date": "2026-12-10",
+    "tags": [],
+    "url": "https://automatal.github.io/files/projects/nyangif-tutorial/",
+    "external": true,
+    "cover": "https://automatal.github.io/files/projects/nyangif-tutorial/images/pt/library.webp",
+    "i18n": {
+      "en": {
+        "title": "NyanGIF — Tutorial",
+        "description": "A platform for dynamic GIF viewing and editing, featuring AI-powered image enhancement."
+      },
+      "es": {
+        "title": "NyanGIF — Tutorial",
+        "description": "Plataforma de visualización dinámica y edición de imágenes GIF, que incluye mejoras de imagen mediante inteligencia artificial."
+      },
+      "fr": {
+        "title": "NyanGIF — Tutoriel",
+        "description": "Plateforme de visualisation dynamique et de modification d'images GIF, intégrant des fonctionnalités d'amélioration d'image par intelligence artificielle."
+      },
+      "de": {
+        "title": "NyanGIF — Anleitung",
+        "description": "Plattform zur dynamischen Anzeige und Bearbeitung von GIF-Bildern mit KI-gestützter Bildverbesserung."
+      },
+      "it": {
+        "title": "NyanGIF — Tutorial",
+        "description": "Piattaforma per la visualizzazione dinamica e la modifica di immagini GIF, con funzionalità di miglioramento delle immagini tramite intelligenza artificiale."
+      },
+      "ja": {
+        "title": "NyanGIF — チュートリアル",
+        "description": "GIF画像の動的な表示と編集に対応し、AIによる画質向上機能も備えたプラットフォームです。"
+      },
+      "zh-CN": {
+        "title": "NyanGIF — 教程",
+        "description": "一个支持GIF图像动态浏览和编辑的平台，并提供基于人工智能的图像增强功能。"
+      },
+      "ko": {
+        "title": "NyanGIF — 튜토리얼",
+        "description": "GIF 이미지의 동적 보기 및 편집을 지원하며, AI 기반 이미지 향상 기능까지 제공하는 플랫폼입니다."
+      },
+      "ru": {
+        "title": "NyanGIF — Руководство",
+        "description": "Платформа для динамического просмотра и редактирования GIF-изображений с функциями улучшения изображений на основе искусственного интеллекта."
+      },
+      "tr": {
+        "title": "NyanGIF — Eğitim",
+        "description": "GIF görsellerini dinamik olarak görüntüleme ve düzenleme olanağı sunan, yapay zekâ destekli görüntü iyileştirme özelliklerine sahip bir platform."
+      },
+      "id": {
+        "title": "NyanGIF — Tutorial",
+        "description": "Platform untuk melihat dan mengedit gambar GIF secara dinamis, dilengkapi dengan fitur peningkatan kualitas gambar berbasis AI."
+      },
+      "hi": {
+        "title": "NyanGIF — ट्यूटोरियल",
+        "description": "GIF छवियों को गतिशील रूप से देखने और संपादित करने का एक प्लेटफ़ॉर्म, जिसमें AI आधारित छवि गुणवत्ता सुधार की सुविधाएँ भी शामिल हैं।"
+      },
+      "bn": {
+        "title": "NyanGIF — টিউটোরিয়াল",
+        "description": "GIF ছবি গতিশীলভাবে দেখার ও সম্পাদনা করার একটি প্ল্যাটফর্ম, যেখানে AI-ভিত্তিক ছবির গুণমান উন্নত করার সুবিধাও রয়েছে।"
+      },
+      "ar": {
+        "title": "NyanGIF — درس تعليمي",
+        "description": "منصة لعرض صور GIF بشكل ديناميكي وتحريرها، مع ميزات تحسين جودة الصور باستخدام الذكاء الاصطناعي."
+      }
+    },
+    "langs": [
+      "pt-BR",
+      "en",
+      "es",
+      "fr",
+      "de",
+      "it",
+      "ja",
+      "zh-CN",
+      "ko",
+      "ru",
+      "tr",
+      "id",
+      "hi",
+      "bn",
+      "ar"
+    ],
+    "added": 1796891059
+  },
+  {
     "slug": "dosye-tutorial",
     "title": "Dosye — Tutorial",
     "description": "Customize suas pastas da forma que desejar com diversas cores, imagens e formatos de ícones diferentes.",
